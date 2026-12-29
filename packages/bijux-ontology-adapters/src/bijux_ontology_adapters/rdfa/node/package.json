@@ -9,5 +9,8 @@
     "htmlparser2": {
       "domutils": "4.1.2"
     }
+  },
+  "engines": {
+    "node": ">=20.19.0"
   }
 }
