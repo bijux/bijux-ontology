@@ -4,5 +4,10 @@
   "private": true,
   "dependencies": {
     "rdfa-streaming-parser": "3.0.2"
+  },
+  "overrides": {
+    "htmlparser2": {
+      "domutils": "4.1.2"
+    }
   }
 }

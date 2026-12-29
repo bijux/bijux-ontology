@@ -1808,6 +1808,10 @@ retains base, language, prefix, reverse and list semantics; its owned graph work
 with ordinary record and vocabulary checks. JSON-LD extraction remains separate.
 Source association is document-level; unsupported XHTML5, unresolved copy
 expansion, empty extraction and failed bounded execution withhold the source.
+The locked runtime selects `domutils` 4.1.2 for `htmlparser2` outside the latter's
+declared 3.x range. The RDFa adapter uses the streaming parser interface, whose
+covered extraction behavior is tested with this lock; the override does not
+qualify the full HTML parser or feed-processing API.
 
 `rdf.answers.read_answers` and `write_answers` preserve finite ASK/SELECT JSON,
 XML and TSV artifacts, including exact RDF terms, unbound cells, duplicate rows
