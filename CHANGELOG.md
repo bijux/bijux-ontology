@@ -1,5 +1,10 @@
 # Changelog
 
+### [#88](https://github.com/bijux/bijux-ontology/pull/88) — qualify ontology dependencies
+
+- Qualify the RDFa parser update and adopt accepted shared workflow and Python tooling.
+- Update Docutils for Python 3.13 and later; the Python 3.11–3.12 alerts remain open.
+
 ## Unreleased
 
 - Remove the artificial root distribution and retain the four independently
