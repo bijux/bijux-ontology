@@ -47,7 +47,7 @@
       - "name": "Verify managed checksums and immutable action references"
         run: |-
           sha256sum --check .github/bijux-std-shared.sha256
-          python .github/scripts/check_pinned_actions.py --manifest-managed .github/standards/repo-config.manifest.json .github/workflows
+          python .github/scripts/check_pinned_actions.py --manifest-managed .github/standards/repo-config.manifest.json --profile consumer --repository "${GITHUB_REPOSITORY##*/}" .github/workflows
   "policy":
     "name": "policy / github"
     "runs-on": "ubuntu-latest"
