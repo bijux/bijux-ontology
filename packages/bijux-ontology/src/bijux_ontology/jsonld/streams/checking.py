@@ -174,7 +174,10 @@ class JSONLDRecordStream(Iterator[JSONLDRecordResult]):
         return self
 
     def __exit__(
-        self, exception_type: object, exception: object, traceback: object
+        self,
+        exception_type: object,
+        exception: object,  # noqa: F841
+        traceback: object,  # noqa: F841
     ) -> None:
         """Mark an unchecked tail without suppressing caller errors."""
         self.close()

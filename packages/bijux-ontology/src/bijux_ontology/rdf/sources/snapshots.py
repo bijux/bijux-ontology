@@ -77,7 +77,10 @@ class _SnapshotStore(Store):
         return self.__source.store.prefix(namespace)
 
     def add(
-        self, triple: tuple[Node, Node, Node], context: Graph, quoted: bool = False
+        self,
+        triple: tuple[Node, Node, Node],
+        context: Graph,
+        quoted: bool = False,  # noqa: F841
     ) -> None:
         """Reject writes through both graph and store operations."""
         raise InputError("Owned RDF readers do not support mutation")
@@ -90,7 +93,7 @@ class _SnapshotStore(Store):
         """Reject removal through both graph and store operations."""
         raise InputError("Owned RDF readers do not support mutation")
 
-    def bind(self, prefix: str, namespace: URIRef, override: bool = True) -> None:
+    def bind(self, prefix: str, namespace: URIRef, override: bool = True) -> None:  # noqa: F841
         """Keep namespace writes outside the read boundary."""
         raise InputError("Owned RDF readers do not support mutation")
 

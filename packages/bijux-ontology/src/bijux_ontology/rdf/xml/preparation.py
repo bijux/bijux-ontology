@@ -75,7 +75,7 @@ class _Boundary:
                 raise LimitExceeded("Expanded XML content exceeds max_bytes")
         self.budget.consume("bytes", size)
 
-    def declaration(self, version: str, encoding: str | None, standalone: int) -> None:
+    def declaration(self, version: str, encoding: str | None, standalone: int) -> None:  # noqa: F841
         """Accept the documented encoding set only after actual XML decoding."""
         self.budget.consume("work")
         self.text(version, expanded=False)

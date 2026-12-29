@@ -60,7 +60,10 @@ class AsyncJSONLDRecords:
         return self
 
     async def __aexit__(
-        self, exception_type: object, exception: object, traceback: object
+        self,
+        exception_type: object,
+        exception: object,  # noqa: F841
+        traceback: object,  # noqa: F841
     ) -> None:
         """Drain the admitted pull before propagating a caller body failure."""
         await self.aclose()

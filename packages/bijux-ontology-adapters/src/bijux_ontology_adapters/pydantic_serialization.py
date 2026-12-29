@@ -43,7 +43,7 @@ from bijux_ontology_adapters.contracts import ModelExtraction
 
 if TYPE_CHECKING:
     from pydantic import BaseModel
-    from pydantic.fields import FieldInfo
+    from pydantic.fields import FieldInfo  # noqa: F401
 
 
 def _identity(model: type["BaseModel"]) -> str:

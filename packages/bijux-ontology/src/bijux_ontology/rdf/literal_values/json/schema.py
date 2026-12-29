@@ -75,7 +75,7 @@ def _engine(schema: object, budget: Budget) -> tuple[Any, int]:
     _, registry_type, specification = backend()
     from jsonschema.validators import extend  # type: ignore[import-untyped]
 
-    def integer(checker: Any, value: object) -> bool:
+    def integer(checker: Any, value: object) -> bool:  # noqa: F841
         """JSON integer means mathematical integrality, excluding booleans."""
         budget.consume("work")
         if isinstance(value, Decimal):

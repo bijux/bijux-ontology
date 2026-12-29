@@ -682,7 +682,9 @@ class BijuxBasicOntology(BasicOntologyInterface):  # type: ignore[misc]
         self._unsupported("The prepared OAK provider is read-only")
 
     def add_missing_property_values(
-        self, curie: str, metadata_map: dict[str, list[str]]
+        self,
+        curie: str,
+        metadata_map: dict[str, list[str]],  # noqa: F841
     ) -> NoReturn:
         """Do not let native defaults manufacture undeclared OBO URL metadata."""
         self._unsupported("Metadata synthesis is not supplied")
@@ -698,7 +700,7 @@ class BijuxBasicOntology(BasicOntologyInterface):  # type: ignore[misc]
     def query(
         self,
         query: str,
-        syntax: str | None = None,
+        syntax: str | None = None,  # noqa: F841
         prefixes: list[str] | None = None,
         **kwargs: Any,
     ) -> NoReturn:
