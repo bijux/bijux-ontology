@@ -179,9 +179,9 @@ class ShaclSession:
 
     def __exit__(
         self,
-        exc_type: type[BaseException] | None,
-        exc: BaseException | None,
-        traceback: TracebackType | None,
+        exc_type: type[BaseException] | None,  # noqa: F841
+        exc: BaseException | None,  # noqa: F841
+        traceback: TracebackType | None,  # noqa: F841
     ) -> None:
         self.close()
 

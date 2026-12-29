@@ -31,10 +31,10 @@ class _Redirects(HTTPRedirectHandler):
 
     def redirect_request(
         self,
-        req: Request,
+        req: Request,  # noqa: F841
         fp: object,
         code: int,
-        msg: str,
+        msg: str,  # noqa: F841
         headers: HTTPMessage,
         newurl: str,
     ) -> Request:

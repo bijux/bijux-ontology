@@ -126,7 +126,7 @@ class ArrowRecordStream:
             raise InputError("The Arrow record stream is closed")
         return self
 
-    def __exit__(self, kind: object, error: object, traceback: object) -> None:
+    def __exit__(self, kind: object, error: object, traceback: object) -> None:  # noqa: F841
         """Release the real reader on all consumer context exits."""
         self.close()
 

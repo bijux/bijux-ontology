@@ -16,7 +16,7 @@ from xml.sax.saxutils import escape
 from bijux_ontology.diagnostics.errors import ResourceError
 
 if TYPE_CHECKING:
-    from elementpath.datatypes import AbstractDateTime, AnyAtomicType
+    from elementpath.datatypes import AbstractDateTime, AnyAtomicType  # noqa: F401
 
 XSD_LEXICAL_TYPES = frozenset(
     {

@@ -104,7 +104,7 @@ def local_sdrf_client(
             term: str,
             ontology: str | None = None,
             exact: bool = True,
-            use_ols_cache_only: bool = False,
+            use_ols_cache_only: bool = False,  # noqa: F841
             **kwargs: object,
         ) -> list[dict[str, str]]:
             """Return only exact selected labels/synonyms and unique accessions."""
@@ -140,7 +140,9 @@ def local_sdrf_client(
             return result
 
         def labels_for_accession(
-            self, accession: str, use_ols_cache_only: bool = False
+            self,
+            accession: str,
+            use_ols_cache_only: bool = False,  # noqa: F841
         ) -> set[str] | None:
             """An unresolved or case-colliding accession cannot supply agreement."""
             term = terminology.resolve(accession, operation)
@@ -153,7 +155,7 @@ def local_sdrf_client(
             self,
             accession: str,
             parent_accession: str,
-            use_ols_cache_only: bool = False,
+            use_ols_cache_only: bool = False,  # noqa: F841
         ) -> bool | None:
             """Qualify exact identities before the consumer's equal-parent shortcut."""
             return terminology.under_parent(accession, parent_accession, operation)

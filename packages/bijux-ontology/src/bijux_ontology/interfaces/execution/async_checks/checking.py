@@ -138,7 +138,10 @@ class AsyncChecks:
         return self
 
     async def __aexit__(
-        self, exception_type: object, exception: object, traceback: object
+        self,
+        exception_type: object,
+        exception: object,  # noqa: F841
+        traceback: object,  # noqa: F841
     ) -> None:
         """Finish all owned cleanup before propagating the caller's body error."""
         await self.aclose()
